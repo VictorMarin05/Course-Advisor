@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="ca-ES" dir="ltr"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INTEL·LIGÈNCIA ARTIFICIAL | Guia docent - Universitat de Lleida (UdL)</title>
+<meta name="description" content="Guia docent de l'assignatura INTEL·LIGÈNCIA ARTIFICIAL per a l'any acadèmic 2026-27">
+<style>/*! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com*/*,:after,:before{border:0 solid #e5e7eb;box-sizing:border-box}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;tab-size:4;-webkit-tap-highlight-color:transparent}body{line-height:inherit;margin:0}hr{border-top-width:1px;color:inherit;height:0}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-size:1em;font-variation-settings:normal}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{border-collapse:collapse;border-color:inherit;text-indent:0}button,input,optgroup,select,textarea{color:inherit;font-family:inherit;font-feature-settings:inherit;font-size:100%;font-variation-settings:inherit;font-weight:inherit;line-height:inherit;margin:0;padding:0}button,select{text-transform:none}[type=button],[type=reset],[type=submit],button{-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{color:#9ca3af;opacity:1}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{height:auto;max-width:100%}[hidden]{display:none}*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: }.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.absolute{position:absolute}.relative{position:relative}.m-10{margin:2.5rem}.m-2{margin:.5rem}.mx-4{margin-left:1rem;margin-right:1rem}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-12{margin-bottom:3rem}.mb-2{margin-bottom:.5rem}.mb-2\.5{margin-bottom:.625rem}.mb-6{margin-bottom:1.5rem}.mb-8{margin-bottom:2rem}.me-2{margin-inline-end:.5rem}.mt-1{margin-top:.25rem}.mt-10{margin-top:2.5rem}.mt-2{margin-top:.5rem}.block{display:block}.inline-block{display:inline-block}.inline{display:inline}.flex{display:flex}.table{display:table}.grid{display:grid}.contents{display:contents}.hidden{display:none}.size-6{height:1.5rem;width:1.5rem}.w-1\/3{width:33.333333%}.w-full{width:100%}.max-w-4xl{max-width:56rem}.table-auto{table-layout:auto}.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.grid-cols-1{grid-template-columns:repeat(1,minmax(0,1fr))}.flex-col{flex-direction:column}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-sm{border-radius:.125rem}.border{border-width:1px}.border-b{border-bottom-width:1px}.border-udl{--tw-border-opacity:1;border-color:#830051;border-color:rgb(131 0 81/var(--tw-border-opacity))}.bg-red-50{--tw-bg-opacity:1;background-color:#fef2f2;background-color:rgb(254 242 242/var(--tw-bg-opacity))}.bg-slate-100{--tw-bg-opacity:1;background-color:#f1f5f9;background-color:rgb(241 245 249/var(--tw-bg-opacity))}.p-4{padding:1rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.py-1{padding-bottom:.25rem;padding-top:.25rem}.py-1\.5{padding-bottom:.375rem;padding-top:.375rem}.py-2{padding-bottom:.5rem;padding-top:.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-extrabold{font-weight:800}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.text-orange-800{--tw-text-opacity:1;color:#9a3412;color:rgb(154 52 18/var(--tw-text-opacity))}.text-red-800{--tw-text-opacity:1;color:#991b1b;color:rgb(153 27 27/var(--tw-text-opacity))}.text-slate-800{--tw-text-opacity:1;color:#1e293b;color:rgb(30 41 59/var(--tw-text-opacity))}.text-slate-900{--tw-text-opacity:1;color:#0f172a;color:rgb(15 23 42/var(--tw-text-opacity))}.text-udl{--tw-text-opacity:1;color:#830051;color:rgb(131 0 81/var(--tw-text-opacity))}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.hover\:bg-udl:hover{--tw-bg-opacity:1;background-color:#830051;background-color:rgb(131 0 81/var(--tw-bg-opacity))}.hover\:text-white:hover{--tw-text-opacity:1;color:#fff;color:rgb(255 255 255/var(--tw-text-opacity))}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}.focus\:ring-4:focus{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color),var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color),0 0 #0000;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.focus\:ring-blue-300:focus{--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253/var(--tw-ring-opacity))}@media (min-width:640px){.sm\:mb-2{margin-bottom:.5rem}.sm\:mr-0{margin-right:0}.sm\:mt-0{margin-top:0}.sm\:flex{display:flex}.sm\:basis-1\/4{flex-basis:25%}.sm\:flex-row{flex-direction:row}.sm\:pr-4{padding-right:1rem}}@media (min-width:1024px){.lg\:mx-0{margin-left:0;margin-right:0}}</style>
+<style>@media print{body,html{height:auto}.no-printme{display:none!important}}body .header{display:grid;grid-auto-flow:column;margin-bottom:1.5rem}body .header .logo{width:11rem;--tw-bg-opacity:1;background-color:#830051;background-color:rgb(131 0 81/var(--tw-bg-opacity));padding:5rem .75rem .75rem}body .layout a{color:#830051;text-decoration:underline}body .layout .section-content h1,body .layout .section-content h2,body .layout .section-content h3,body .layout .section-content h4,body .layout .section-content h5,body .layout .section-content h6{margin-bottom:1.5rem}body .layout .section-content h1{font-weight:900;padding-top:1rem}body .layout .section-content h1,body .layout .section-content h2{border-bottom:1px solid #cbd5e1;font-size:1.875rem;line-height:2.25rem;padding-bottom:.25rem}body .layout .section-content h2{font-weight:300;letter-spacing:-.025em;padding-top:.5rem}body .layout .section-content h3{font-size:1.5rem;font-weight:800;line-height:2rem}body .layout .section-content h4{font-size:1.5rem;font-weight:300;letter-spacing:-.025em;line-height:2rem}body .layout .section-content h5{font-size:1.25rem;font-weight:800;line-height:1.75rem}body .layout .section-content h6{font-size:1.125rem;font-weight:800;line-height:1.75rem}body .layout .section-content ol,body .layout .section-content p,body .layout .section-content ul{margin-bottom:1rem}body .layout .section-content ol,body .layout .section-content ul{margin-left:1rem;padding-left:1.5rem}body .layout .section-content ul{list-style-type:disc}body .layout .section-content ol{list-style-type:decimal}body .layout .section-content li{margin-bottom:.25rem}body .layout .section-content table{margin-top:.25rem;table-layout:auto;text-align:left;vertical-align:top;width:100%}@media (min-width:640px){body .layout .section-content table{margin-top:0}}body .layout .section-content table thead{--tw-bg-opacity:1;background-color:#f1f5f9;background-color:rgb(241 245 249/var(--tw-bg-opacity));--tw-text-opacity:1;color:#374151;color:rgb(55 65 81/var(--tw-text-opacity))}body .layout .section-content table caption{display:none}body .layout .section-content table tr{border-bottom-width:1px;vertical-align:top}body .layout .section-content table tr td,body .layout .section-content table tr th{padding:.5rem;text-align:left;vertical-align:top}</style>
+<style>a.button[data-v-7ae88d5a]{border-radius:.375rem;border-width:1px;margin-inline-end:.5rem;margin-bottom:.5rem;--tw-border-opacity:1;border-color:#830051;border-color:rgb(131 0 81/var(--tw-border-opacity));padding:.5rem .75rem;text-align:center;--tw-text-opacity:1;color:#830051;color:rgb(131 0 81/var(--tw-text-opacity))}a.button[data-v-7ae88d5a]:hover{--tw-bg-opacity:1;background-color:#830051;background-color:rgb(131 0 81/var(--tw-bg-opacity));--tw-text-opacity:1;color:#fff;color:rgb(255 255 255/var(--tw-text-opacity))}a.button[data-v-7ae88d5a]:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color),var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) #93c5fd,0 0 #0000;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000);--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253/var(--tw-ring-opacity))}</style>
+<style>.skip-link{background-color:#fff;color:#ba5382;font-size:.875rem;padding:.75rem;position:absolute;right:100%;top:1.5rem}</style>
+<style>.header .langs[data-v-fde7d534]{justify-self:end}.header .langs ul[data-v-fde7d534]{align-content:flex-end;display:flex;flex-direction:column;margin-bottom:.5rem;margin-top:.5rem}@media (min-width:640px){.header .langs ul[data-v-fde7d534]{flex-direction:row}}.header .langs ul li[data-v-fde7d534]{margin-bottom:.625rem}@media (min-width:640px){.header .langs ul li[data-v-fde7d534]{margin-bottom:0}}.header .langs ul a[data-v-fde7d534]{border-radius:.125rem;border-width:1px;margin-inline-end:.5rem;margin-bottom:.5rem;--tw-border-opacity:1;border-color:#830051;border-color:rgb(131 0 81/var(--tw-border-opacity));font-size:.75rem;line-height:1rem;padding:.375rem .625rem;text-align:center;--tw-text-opacity:1;color:#830051;color:rgb(131 0 81/var(--tw-text-opacity))}.header .langs ul a[data-v-fde7d534]:hover{--tw-bg-opacity:1;background-color:#830051;background-color:rgb(131 0 81/var(--tw-bg-opacity));--tw-text-opacity:1;color:#fff;color:rgb(255 255 255/var(--tw-text-opacity))}.header .langs ul a[data-v-fde7d534]:focus{outline:2px solid transparent;outline-offset:2px;--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color),var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) #93c5fd,0 0 #0000;box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000);--tw-ring-opacity:1;--tw-ring-color:rgb(147 197 253/var(--tw-ring-opacity))}.header .langs ul a[aria-current][data-v-fde7d534]{--tw-bg-opacity:1;background-color:#cbd5e1;background-color:rgb(203 213 225/var(--tw-bg-opacity));--tw-text-opacity:1;color:#1e293b;color:rgb(30 41 59/var(--tw-text-opacity))}.header .langs ul button[data-v-fde7d534]{font-size:.75rem;line-height:1rem;margin-inline-end:.5rem;margin-bottom:.5rem;padding:.375rem .625rem;text-align:center;--tw-text-opacity:1;color:#830051;color:rgb(131 0 81/var(--tw-text-opacity))}.header .langs ul button[aria-current][data-v-fde7d534]{--tw-bg-opacity:1;background-color:#cbd5e1;background-color:rgb(203 213 225/var(--tw-bg-opacity));--tw-text-opacity:1;color:#1e293b;color:rgb(30 41 59/var(--tw-text-opacity))}</style>
+<style>h1[data-v-bf09b851]{font-size:2.25rem;line-height:2.5rem;margin-bottom:2rem;text-transform:uppercase;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}h1 span[data-v-bf09b851]{display:block;font-weight:800}.guia-detail[data-v-bf09b851]{font-size:1.125rem;line-height:1.75rem;margin-bottom:1.5rem}.guia-detail dt[data-v-bf09b851]{display:inline-block;margin-right:.5rem}.guia-detail dd[data-v-bf09b851]{display:inline}.guia-info[data-v-bf09b851]{margin-bottom:2.5rem}.guia-info__row[data-v-bf09b851]{align-content:flex-start;margin-bottom:.5rem}@media (min-width:640px){.guia-info__row[data-v-bf09b851]{display:flex;flex-direction:row;margin-bottom:.5rem}}.guia-info__row dt[data-v-bf09b851]{font-weight:600}@media (min-width:640px){.guia-info__row dt[data-v-bf09b851]{flex-basis:25%;margin-right:0;padding-right:1rem;text-align:right}}.guia-info__row dd[data-v-bf09b851]{margin-bottom:.25rem}@media (min-width:640px){.guia-info__row dd[data-v-bf09b851]{flex-basis:75%}}.section-title[data-v-bf09b851]{font-size:1.875rem;line-height:2.25rem;margin-bottom:1.5rem;--tw-text-opacity:1;color:#0f172a;color:rgb(15 23 42/var(--tw-text-opacity));-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.section-content[data-v-bf09b851]{margin-bottom:3rem;padding-bottom:2rem;position:relative}.section-content[data-v-bf09b851]:after{border-top:1px solid #cbd5e1;bottom:0;content:"";left:0;position:absolute;width:40%}table[data-v-bf09b851]{margin-top:.25rem;table-layout:auto;text-align:left;vertical-align:top;width:100%}@media (min-width:640px){table[data-v-bf09b851]{margin-top:0}}table thead[data-v-bf09b851]{--tw-bg-opacity:1;background-color:#f1f5f9;background-color:rgb(241 245 249/var(--tw-bg-opacity));--tw-text-opacity:1;color:#374151;color:rgb(55 65 81/var(--tw-text-opacity))}table caption[data-v-bf09b851]{display:none}table tbody tr[data-v-bf09b851]{border-bottom-width:1px;vertical-align:top}table td[data-v-bf09b851],table th[data-v-bf09b851]{padding:.5rem}</style>
+<link rel="stylesheet" href="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/entry.CafbNZld_J9Cm.css">
+<link rel="modulepreload" as="script" crossorigin="" href="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/entry.DinxSwXg_J9Cm.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/default.CRCJNgyb.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/vue.f36acd1f.DxctgJvW.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/nuxt-link.CwDLA9ye.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/logo_udl.D0-Y7jhk.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/_id_.DF9IXV1d.js">
+<link rel="modulepreload" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/useDirectus.D-CaRFyO.js">
+<link rel="prefetch" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/error.68t4-hSU.js">
+<link rel="prefetch" as="script" crossorigin="" href="https://guiadocent.udl.cat/_nuxt/i18n.config.DWbj-Hg9.js">
+<link rel="prefetch" as="image" type="image/png" href="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/logo_udl.DrCg919K_J9Cm.png">
+<script type="module" src="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/entry.DinxSwXg_J9Cm.js" crossorigin=""></script><link rel="stylesheet" href="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/_id_.BRVc8ILy_J9Cm.css"><link rel="stylesheet" href="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/default.1Q8QxAHE_J9Cm.css"></head><body><div id="__nuxt"><div><!--[--><!----><a href="#main" class="skip-link">Go to main contents</a><div class="layout container max-w-4xl mx-auto grid grid-cols-1 text-slate-800 mb-8"><header class="header" data-v-fde7d534=""><div class="logo" data-v-fde7d534=""><img src="INTEL%C2%B7LIG%C3%88NCIA%20ARTIFICIAL%20_%20Guia%20docent%20-%20Universitat%20de%20Lleida%20(UdL)_files/logo_udl.DrCg919K_J9Cm.png" alt="Logo Universitat de Lleida" data-v-fde7d534=""></div><div class="langs no-printme" data-v-fde7d534=""><ul data-v-fde7d534=""><!----><!--[--><li data-v-fde7d534=""><a href="https://guiadocent.udl.cat/html/2026-27_102020" class="" data-v-fde7d534="">Català</a></li><li data-v-fde7d534=""><a href="https://guiadocent.udl.cat/es/html/2026-27_102020" class="" data-v-fde7d534="">Español</a></li><li data-v-fde7d534=""><a href="https://guiadocent.udl.cat/en/html/2026-27_102020" class="" data-v-fde7d534="">English</a></li><!--]--></ul></div></header><!--[--><div data-v-bf09b851=""><main id="main" class="mx-4 lg:mx-0" data-v-bf09b851=""><div data-v-bf09b851=""><h1 data-v-bf09b851="">Guia docent <!----><span data-v-bf09b851="">INTEL·LIGÈNCIA ARTIFICIAL</span></h1><dl class="guia-detail" data-v-bf09b851=""><div data-v-bf09b851=""><dt data-v-bf09b851="">Any acadèmic</dt><dd data-v-bf09b851="">2026-27</dd></div></dl><h2 class="section-title" data-v-bf09b851="">Informació general de l'assignatura</h2><dl class="guia-info" data-v-bf09b851=""><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Denominació</dt><dd data-v-bf09b851="">INTEL·LIGÈNCIA ARTIFICIAL</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Codi</dt><dd data-v-bf09b851="">102020</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Semestre d'impartició</dt><dd data-v-bf09b851="">1r SEMESTRE</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Caràcter</dt><dd data-v-bf09b851=""><div class="relative overflow-x-auto" data-v-bf09b851=""><table title="Caràcter" data-v-bf09b851=""><caption data-v-bf09b851="">Taula informativa sobre el grau/master on s'imparteix l'assignatura, el curs, el caràcter i la modalitat</caption><thead data-v-bf09b851=""><tr data-v-bf09b851=""><th scope="col" data-v-bf09b851="">Grau/Màster</th><th scope="col" data-v-bf09b851="">Curs</th><th scope="col" data-v-bf09b851="">Caràcter</th><th scope="col" data-v-bf09b851="">Modalitat</th><th scope="col" data-v-bf09b851="">Estat</th></tr></thead><tbody data-v-bf09b851=""><!--[--><tr data-v-bf09b851=""><td data-v-bf09b851="">Doble titulació: Grau en Enginyeria Informàtica i Grau en Administració i Direcció d'Empreses</td><td data-v-bf09b851="">4</td><td data-v-bf09b851="">OBLIGATÒRIA</td><td data-v-bf09b851="">Presencial</td><td data-v-bf09b851="">Docència</td></tr><tr data-v-bf09b851=""><td data-v-bf09b851="">Grau en Enginyeria Informàtica</td><td data-v-bf09b851="">3</td><td data-v-bf09b851="">OBLIGATÒRIA</td><td data-v-bf09b851="">Presencial</td><td data-v-bf09b851="">Docència</td></tr><tr data-v-bf09b851=""><td data-v-bf09b851="">Màster Universitari en Enginyeria Informàtica</td><td data-v-bf09b851="">0 - 1</td><td data-v-bf09b851="">COMPLEMENTS DE FORMACIÓ</td><td data-v-bf09b851="">Presencial</td><td data-v-bf09b851="">Docència</td></tr><tr data-v-bf09b851=""><td data-v-bf09b851="">Programa Acadèmic de Recorregut Successiu - Enginyeria Informàtica</td><td data-v-bf09b851="">3</td><td data-v-bf09b851="">OBLIGATÒRIA</td><td data-v-bf09b851="">Presencial</td><td data-v-bf09b851="">Docència</td></tr><!--]--></tbody></table></div></dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Crèdits ECTS</dt><dd data-v-bf09b851="">6</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Tipus d'activitat, crèdits i grups</dt><dd data-v-bf09b851=""><div class="relative overflow-x-auto" data-v-bf09b851=""><table title="Tipus d'activitat, crèdits i grups" data-v-bf09b851=""><caption data-v-bf09b851="">Taula informativa sobre el tipus d'activitat, crèdits impartits i nombre grups de l'assignatura</caption><thead data-v-bf09b851=""><tr data-v-bf09b851=""><th scope="col" data-v-bf09b851="">Tipus d'activitat</th><th scope="col" data-v-bf09b851="">Nombre de crèdits</th><th scope="col" data-v-bf09b851="">Nombre de grups</th></tr></thead><tbody data-v-bf09b851=""><!--[--><tr data-v-bf09b851=""><td data-v-bf09b851="">TEORIA</td><td data-v-bf09b851="">  3.0</td><td data-v-bf09b851="">1</td></tr><tr data-v-bf09b851=""><td data-v-bf09b851="">PRALAB</td><td data-v-bf09b851="">  3.0</td><td data-v-bf09b851="">2</td></tr><!--]--></tbody></table></div></dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Coordinació</dt><dd data-v-bf09b851="">TORRES MONTIEL, EDUARD</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Departament/s</dt><dd data-v-bf09b851="">ENGINYERIA INFORMÀTICA I DISSENY DIGITAL</dd></div><div class="guia-info__row" data-v-bf09b851=""><dt data-v-bf09b851="">Informació important sobre tractament de dades</dt><dd data-v-bf09b851="">Consulteu <a href="https://unidisc.csuc.cat/index.php/s/6YmWjHtUWcryan1" target="_blank">aquest document</a>.</dd></div></dl><h2 class="section-title" data-v-bf09b851="">Professorat, crèdits impartits i idioma</h2><div class="section-content" data-v-bf09b851=""><div class="relative overflow-x-auto mb-8" data-v-bf09b851=""><table title="Professor/a" data-v-bf09b851=""><caption data-v-bf09b851="">Taula informativa del professorat i crèdits que imparteix l'assignatura</caption><thead data-v-bf09b851=""><tr data-v-bf09b851=""><th scope="col" class="whitespace-nowrap" data-v-bf09b851="">Professor/a</th><th scope="col" data-v-bf09b851="">Crèdits impartits</th><th scope="col" data-v-bf09b851="">Idioma d'impartició</th></tr></thead><tbody data-v-bf09b851=""><!--[--><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">ALÒS PASCUAL, JOSEP</th><td data-v-bf09b851="">1,5</td><td data-v-bf09b851="">CAT:   17%</td></tr><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">MOR MARTINEZ, GERARD JORDI</th><td data-v-bf09b851="">4,5</td><td data-v-bf09b851="">CAT:   50%</td></tr><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">TORRES MONTIEL, EDUARD</th><td data-v-bf09b851="">3</td><td data-v-bf09b851="">CAT:   33%</td></tr><!--]--></tbody></table></div></div><h2 class="section-title" data-v-bf09b851="">Tutories</h2><div class="section-content" data-v-bf09b851=""><div class="relative overflow-x-auto mb-8" data-v-bf09b851=""><table title="Professor/a" data-v-bf09b851=""><caption data-v-bf09b851="">Taula informativa del professorat que imparteix l'assignatura</caption><thead data-v-bf09b851=""><tr data-v-bf09b851=""><th scope="col" class="whitespace-nowrap" data-v-bf09b851="">Professor/a</th><th scope="col" data-v-bf09b851="">Adreça electrònica</th><th scope="col" data-v-bf09b851="">Lloc i horari</th></tr></thead><tbody data-v-bf09b851=""><!--[--><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">ALÒS PASCUAL, JOSEP</th><td data-v-bf09b851="">josep.alos@udl.cat</td><td data-v-bf09b851=""></td></tr><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">MOR MARTINEZ, GERARD JORDI</th><td data-v-bf09b851="">gerard.mor@udl.cat</td><td data-v-bf09b851=""></td></tr><tr data-v-bf09b851=""><th scope="row" data-v-bf09b851="">TORRES MONTIEL, EDUARD</th><td data-v-bf09b851="">eduard.torres@udl.cat</td><td data-v-bf09b851=""></td></tr><!--]--></tbody></table></div></div><h2 class="section-title" data-v-bf09b851="">Informació complementària de l'assignatura</h2><div class="section-content" data-v-bf09b851=""><p>Per a qualsevol dubte i/o qüestió&nbsp;podeu enviar un correu electrònic al professor de l'assignatura.</p>
+</div><div data-v-bf09b851=""><h2 class="section-title" data-v-bf09b851="">Competències</h2><div class="section-content" data-v-bf09b851=""><ul data-v-bf09b851=""><!--[--><li data-v-bf09b851="">Tenir motivació per la qualitat i la millora continua.</li><li data-v-bf09b851="">Capacitat d'anàlisi i síntesi.</li><li data-v-bf09b851="">Coneixement, administració i manteniment sistemes, serveis i aplicacions informàtiques.</li><!--]--></ul></div></div><!----><h2 class="section-title" data-v-bf09b851="">Continguts fonamentals de l'assignatura</h2><div class="section-content" data-v-bf09b851=""><p>El contingut del curs és el següent:</p>
+
+<p>1. Introducció a la intel·ligència artificial</p>
+
+<p>2. Algorismes de cerca: cerca no informada i informada</p>
+
+<ul>
+	<li>Algorismes&nbsp;de cerca&nbsp;no informada: DFS, BFS, IDS</li>
+	<li>Algorismes&nbsp;de cerca&nbsp;informada: UCS, BestH, A*</li>
+</ul>
+
+<p>3. Aprenentatge automàtic: aprenentatge supervisat i no supervisat</p>
+
+<ul>
+	<li>Algorismes&nbsp;d'aprenentatge&nbsp;supervisat: aprenentatge&nbsp;Bayesià, arbres&nbsp;de decisió</li>
+	<li>Algorismes&nbsp;d'aprenentatge&nbsp;no supervisat: clustering jeràrquic, k-means.</li>
+</ul>
+</div><h2 class="section-title" data-v-bf09b851="">Eixos metodològics de l'assignatura</h2><div class="section-content" data-v-bf09b851=""><p>Cada setmana l'estudiant assisteix a 2 hores amb el Grup Gran i a 2&nbsp;hores amb el Grup Mitjà.</p>
+
+<p>Les sessions amb Grup Mitjà s'imparteixen al laboratori.</p>
+
+<p>En les sessions de Grup Gran es presenten els temes que es poden consultar a l'apartat de continguts.&nbsp;Incorporen exemples il·lustratius i propostes de problemes per resoldre en les classes de laboratori.</p>
+
+<p>En les sessions de Grup Mitjà es presenten problemes i s'analitzen les solucions proposades.</p>
+
+<p>En les sessions de Grup Mitjà també es poden presentar les pràctiques de l'assignatura i es realitza el treball de laboratori corresponent.</p>
+
+<p>A les classes de laboratori es resolen els problemes proposats. També&nbsp;s'implementen els algorismes presentats en la classe teòrica. En una primera fase l'alumne observa com el professor implementa un algorisme i com avalua la seva correcció i&nbsp;eficiència. En una segona fase l'alumne comença a resoldre la pràctica proposada.</p>
+
+<p>El treball autònom de l'estudiant consisteix en la resolució dels exercicis proposats i les tasques de pràctiques quan així s'indiqui.</p>
+
+<p>El llenguatge de programació és Python. La qualitat del codi és un aspecte rellevant.</p>
+</div><h2 class="section-title" data-v-bf09b851="">Pla de desenvolupament de l'assignatura</h2><div class="section-content" data-v-bf09b851=""><table style="width: 670px;" cellspacing="0" cellpadding="4">
+<tbody>
+<tr>
+<td style="width: 30.25px;">
+<p><strong>Sem</strong></p>
+</td>
+<td style="width: 152.2px;">
+<p><strong>Descripció</strong></p>
+</td>
+<td style="width: 163.75px;">
+<p><strong>Activitat Presencial GG</strong></p>
+</td>
+<td style="width: 123.667px;">
+<p><strong>Activitat Presencial GM</strong></p>
+</td>
+<td style="width: 132.333px;">
+<p style="margin-right: -0.04in;"><strong>Treball autònom</strong></p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>1</p>
+</td>
+<td style="width: 152.2px;">
+<p>Introducció a la intel.ligència artificial</p>
+</td>
+<td style="width: 163.75px;">
+<p>T1- Introducció&nbsp;a la intel.ligència artificial</p>
+</td>
+<td style="width: 123.667px;">
+<p>&nbsp;</p>
+Tutorial Python
+<p>&nbsp;</p>
+</td>
+<td style="width: 132.333px;">
+<p>Consultar bibliografia i programa</p>
+<p>Tutorial Python</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>2</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca no informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T2- Algoritmes de cerca</p>
+</td>
+<td style="width: 123.667px;">
+<p>Problemes T2</p>
+</td>
+<td style="width: 132.333px;">
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>3</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca no informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T2 - Algoritmes de cerca</p>
+</td>
+<td style="width: 123.667px;">
+<p>Problemes T2</p>
+<p><strong>Presentació Pràctica1: (P1)</strong></p>
+</td>
+<td style="width: 132.333px;">
+<p>P1</p>
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>4</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca no informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T2- Algoritmes&nbsp;de cerca</p>
+</td>
+<td style="width: 123.667px;">
+<p>P1</p>
+</td>
+<td style="width: 132.333px;">
+<p>P1</p>
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>5</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T2- Algoritmes&nbsp;de cerca</p>
+</td>
+<td style="width: 123.667px;">P1</td>
+<td style="width: 132.333px;">
+<p>P1</p>
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>6</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T2- Algoritmes&nbsp;de cerca</p>
+</td>
+<td style="width: 123.667px;">
+<p>P1</p>
+</td>
+<td style="width: 132.333px;">
+<p>P1</p>
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>7</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca informada&nbsp;</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p><strong>Entrega P1</strong></p>
+</td>
+<td style="width: 132.333px;">
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>8</p>
+</td>
+<td style="width: 152.2px;">
+<p>Cerca informada</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">Resolució dubtes T2</td>
+<td style="width: 132.333px;">
+<p>Problemes T2</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>9</p>
+</td>
+<td style="width: 152.2px;">
+<p>&nbsp;</p>
+</td>
+<td style="width: 163.75px;">
+<p><strong>1</strong><sup><strong>er</strong></sup><strong> Parcial</strong></p>
+</td>
+<td style="width: 123.667px;">
+<p>&nbsp;</p>
+</td>
+<td style="width: 132.333px;">
+<p>Estudiar</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>10</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentatge supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p>Problemes T3</p>
+</td>
+<td style="width: 132.333px;">&nbsp;
+<p>Problemes T3</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>11</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentatge supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p><strong>Presentació Pràctica2 (P2)</strong></p>
+</td>
+<td style="width: 132.333px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>12</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentage supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+<td style="width: 132.333px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>13</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentage supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+<td style="width: 132.333px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>14</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentage no supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3- Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+<td style="width: 132.333px;">
+<p>P2</p>
+<p>Problemes T3</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>15</p>
+</td>
+<td style="width: 152.2px;">
+<p>Aprenentage no supervisat</p>
+</td>
+<td style="width: 163.75px;">
+<p>T3 - Aprenentatge automàtic</p>
+</td>
+<td style="width: 123.667px;">
+<p><strong>Entrega P2</strong></p>
+<p>Resolució dubtes T3</p>
+</td>
+<td style="width: 132.333px;">
+<p>Problemes</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>16</p>
+</td>
+<td style="width: 152.2px;">
+<p>&nbsp;</p>
+</td>
+<td style="width: 163.75px;">
+<p><strong>2</strong><sup><strong>on</strong></sup><strong> Parcial</strong></p>
+</td>
+<td style="width: 123.667px;">
+<p>&nbsp;</p>
+</td>
+<td style="width: 132.333px;">
+<p>Estudiar</p>
+</td>
+</tr>
+<tr>
+<td style="width: 30.25px;">
+<p>17</p>
+</td>
+<td style="width: 152.2px;">
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+</td>
+<td style="width: 163.75px;">
+<p><strong>2</strong><sup><strong>on</strong></sup><strong> Parcial</strong></p>
+</td>
+<td style="width: 123.667px;">
+<p>&nbsp;</p>
+</td>
+<td style="width: 132.333px;">
+<p>Estudiar</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<table id="_idJsp3__idJsp50" class="myFaces_panelTabbedPane tabPanel" style="border-spacing: 0px; border-style: none; empty-cells: show; font-family: times; padding: 0px; width: 1596px;" cellspacing="0"></table></div><h2 class="section-title" data-v-bf09b851="">Sistema d'avaluació</h2><div class="section-content" data-v-bf09b851=""><p>Taula. Activitats d’avaluació</p>
+<table style="width: 666px;" cellspacing="1" cellpadding="7">
+<tbody>
+<tr>
+<td>
+<p><strong>Acr.</strong></p>
+</td>
+<td>
+<p><strong>Activitats d’avaluació</strong></p>
+</td>
+<td>
+<p><strong>Ponderació</strong></p>
+</td>
+<td>
+<p><strong>Nota Mínima</strong></p>
+</td>
+<td>
+<p><strong>En grup</strong></p>
+</td>
+<td>
+<p><strong>Obligatoria</strong></p>
+</td>
+<td>
+<p><strong>Recuperable</strong></p>
+</td>
+</tr>
+<tr>
+<td>
+<p style="margin-left: 0.02in; margin-right: -0.08in;"><em>PE1</em></p>
+</td>
+<td>
+<p style="margin-left: 0.12in;"><em>Examen 1</em><sup><em>er</em></sup><em> Parcial</em></p>
+</td>
+<td>
+<p>25%</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>
+<p style="margin-left: 0.02in; margin-right: -0.08in;"><em>PE2</em></p>
+</td>
+<td>
+<p style="margin-left: 0.12in;"><em>Examen 2</em><sup><em>on</em></sup><em> Parcial</em></p>
+</td>
+<td>
+<p>25%</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>NO</td>
+</tr>
+<tr>
+<td>
+<p style="margin-left: 0.02in; margin-right: -0.08in;"><em>P1</em></p>
+</td>
+<td>
+<p style="margin-left: 0.12in;"><em>Pràctica1 </em></p>
+</td>
+<td>
+<p>25%</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>SI (&lt;=2)</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+</tr>
+<tr>
+<td>
+<p style="margin-left: 0.02in; margin-right: -0.08in;"><em>P2</em></p>
+</td>
+<td>
+<p style="margin-left: 0.12in;"><em>Pràctica2 </em></p>
+</td>
+<td>
+<p>25%</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>SI (&lt;=2)</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+</tr>
+<tr>
+<td>
+<p style="margin-left: 0.02in; margin-right: -0.08in;"><em>PCL</em></p>
+</td>
+<td>
+<p style="margin-left: 0.12in;"><em>Participació Classe</em></p>
+</td>
+<td>
+<p>0.5 punts</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+<td>
+<p>NO</p>
+</td>
+</tr>
+<tr>
+<td colspan="7">
+<p>&nbsp;</p>
+</td>
+</tr>
+<tr>
+<td colspan="7">
+<p><strong>NotaFinal</strong> = 0,25*PE1 + 0,25*PE2 + 0,25*P1 + 0,25*P2 + 0,05*PCL</p>
+</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Descripció detallada:</strong></p>
+<p><strong>Activitat </strong>Prova escrita PE1</p>
+<p>Setmana 9</p>
+<p><strong>Percentatge </strong>25% <strong>Realització </strong>Individual</p>
+<p><strong>Avaluació: </strong>La prova escrita s'avaluarà sobre 10 punts.</p>
+<p><strong>Objectius</strong></p>
+<ul>
+<li>Dissenyar, implementar i avaluar algorismes de cerca&nbsp;no informada i&nbsp;informada caracterizant les seves complexitats en espai i temps</li>
+<li>Seleccionar heurístiques i implementar les funcions d'avaluació corresponents per algorismes de&nbsp;cerca</li>
+<li>Abstreure i representar problemes de cerca</li>
+<li>Avaluar algorismes de cerca no informada i informada caracteritzant les seves complexitats en&nbsp;espai i temps</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Activitat </strong>Prova escrita PE2</p>
+<p>Setmanes 16-17</p>
+<p><strong>Percentatge </strong>25% <strong>Realització </strong>Individual</p>
+<p><strong>Avaluació: </strong>La prova escrita s'avaluarà&nbsp;sobre 10 punts.</p>
+<p><strong>Objectius</strong></p>
+<ul>
+<li>Avaluar i implementar algorismes d'aprenentatge supervisat i no supervisat.</li>
+<li>Seleccionar la tècnica més apropiada d'aprenentatge supervisat en funció del domini.</li>
+</ul>
+<p>&nbsp;</p>
+<p><strong>Activitat </strong>Pràctica P1</p>
+<p>Setmana 7</p>
+<p><strong>Percentatge </strong>25% <strong>Realització </strong>Individual o en grup</p>
+<p><strong>Avaluació: </strong>La pràctica s'avaluarà sobre 10 punts.</p>
+<p>La pràctica té una única data de lliurament. La nota obtinguda no es pot recuperar.</p>
+<p><strong>Objectius</strong></p>
+<ul>
+<li>Dissenyar, implementar i avaluar algorismes de cerca no informada i informada.</li>
+<li>Seleccionar heurístiques i implementar les funcions d'avaluació corresponents per algorismes de&nbsp;cerca.</li>
+<li>Avaluar algorismes de cerca no informada i informada caracteritzant les seves complexitats en&nbsp;espai i temps.</li>
+<li>Redactar documents que descriguin l'arquitectura, disseny i implementació d'un&nbsp;component d'un sistema intel·ligent.<br>&nbsp;</li>
+</ul>
+<p><strong>Activitat </strong>Pràctica P2</p>
+<p>Setmana 15</p>
+<p><strong>Percentatge </strong>25% <strong>Caràcter </strong>Obligatori <strong>Realització </strong>Individual o en grup</p>
+<p><strong>Avaluació: </strong>La pràctica s'avaluarà sobre 10 punts.</p>
+<p>La pràctica té una única data de lliurament. La nota obtinguda no es pot recuperar.</p>
+<p><strong>Objectius</strong></p>
+<ul>
+<li>Avaluar i implementar algorismes d'aprenentatge supervisat.</li>
+<li>Seleccionar la tècnica més apropiada d'aprenentatge supervisat en funció del domini.</li>
+<li>Redactar documents que descriguin l'arquitectura, disseny i implementació d'un&nbsp;component&nbsp;d'un sistema intel·ligent.</li>
+</ul>
+<p><strong>Sobre l'ús indegut de la Intel·ligència Artificial Generativa:</strong></p>
+<p><span class="translatable-message">Davant la possibilitat de l'ús per part dels estudiants d'eines d'IA generativa en les activitat de l'assignatura, el professor es reserva el dret de fer una revisió individual per comprovar si els estudiants comprenen la sol·lució entregada.</span></p>
+<p>Les eines d’Intel·ligència Artificial Generativa poden ser un recurs valuós per reforçar l’aprenentatge i optimitzar tasques de suport. Tanmateix, no poden substituir les aportacions personals, la reflexió crítica ni la creativitat pròpia que es requereixen en el treball acadèmic.</p>
+<p>No està permès l'ús d'aquestes eines per solucionar les activitats d'avaluació.</p>
+<p>L’ús indegut d'aquestes eines pot constituir frau acadèmic i comportar conseqüències disciplinàries, d’acord amb la Normativa de Convivència de la UdL.</p>
+<p><strong>Criteri d'assignació de matrícules d'honor:</strong></p>
+<p>Per a obtenir una matrícula d'honor, és necessari complir les següents condicions:</p>
+<ol start="1">
+<li>Totes les proves escrites qualificades amb una nota igual o superior a 9.</li>
+<li>Nota final igual o superior a 9.</li>
+</ol>
+<p>De tot l'alumnat que compleixi les condicions, s'assignaran les matrícules d'honor disponibles per ordre de nota final més alta.</p>
+<p><strong>Avaluació alternativa</strong>&nbsp;(estudiants que renuncien a l'avaluació continua):</p>
+<p>L'estudiant que compti amb el vistiplau per ser avaluat mitjançant avaluació alternativa (vegeu requisits i procediment a la normativa d'avaluació) haurà de fer les següents activitats.</p>
+<ul>
+<li><strong>Examen únic</strong>&nbsp;(100%): Recuperable.&nbsp;Data de realització: la data per a la realització de l'examen del 2n parcial fixada per l'EPS.&nbsp;Aquest&nbsp;examen consisteix en una prova escrita de tot el temari de l'assignatura.</li>
+<li><strong>Recuperació de l'examen únic</strong>&nbsp;(100%):&nbsp;Data de realització: la data per a la realització de l'examen de&nbsp;recuperació&nbsp;fixada per l'EPS. La realització de la recuperació de l'examen&nbsp;no condiciona la qualificació màxima assolible en l'assignatura.</li>
+</ul>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p>&nbsp;</p></div><h2 class="section-title" data-v-bf09b851="">Bibliografia i recursos d'informació</h2><div class="section-content" data-v-bf09b851=""><p>- Artificial Intelligence: A Modern Approach</p>
+
+<p>&nbsp; Stuart. J. Russell and Peter. Norvig</p>
+
+<p>&nbsp; Prentice Hall, 2009</p>
+
+<p>&nbsp;</p>
+
+<p>- Essentials of Artificial Intelligence</p>
+
+<p>&nbsp; Matt Ginsberg</p>
+
+<p>&nbsp; Morgan Kaufmann Pub, 1993</p>
+
+<p>&nbsp;</p>
+
+<p>- Handbook of Satisfiability</p>
+
+<p>&nbsp; Biere, Armin and Heule, Marijn J. H. and van Maaren, Hans and Walsh, Toby</p>
+
+<p>&nbsp; IOS Press,&nbsp; 2009</p>
+
+<p>&nbsp;</p>
+
+<p>- Data Mining: Practical Machine Learning Tools and Techniques</p>
+
+<p>&nbsp; Ian H. Witten and Eibe Frank</p>
+
+<p>&nbsp; Morgan Kaufmann, 2005</p>
+</div></div></main></div><!--]--></div><!--]--></div></div><script type="application/json" id="__NUXT_DATA__" data-ssr="true">[["Reactive",1],{"data":2,"state":112,"once":114,"_errors":115,"serverRendered":116,"path":117},{"tUOzb6gHiS":3},{"id":4,"ass_codnum":5,"cursaca":6,"codi":7,"credits":8,"actius_ra":9,"last_date_published":10,"caracter":11,"activitats":35,"coordinacio":43,"departament":7,"guies_professorat":44,"guies_professorat_tutories":63,"translations":76,"detallassignatura":81,"GUIA_RAM":89,"GUIA_COM":90},"2026-27_102020","102020","2026-27",null,"6",false,"2026-07-02T11:55:56",[12,20,25,31],{"curs_pla":13,"translations":14},"4",[15],{"grau_master":16,"tipass":17,"modalitat":18,"nomes_examen":19},"Doble titulació: Grau en Enginyeria Informàtica i Grau en Administració i Direcció d'Empreses","OBLIGATÒRIA","Presencial","Docència",{"curs_pla":21,"translations":22},"3",[23],{"grau_master":24,"tipass":17,"modalitat":18,"nomes_examen":19},"Grau en Enginyeria Informàtica",{"curs_pla":26,"translations":27},"0 - 1",[28],{"grau_master":29,"tipass":30,"modalitat":18,"nomes_examen":19},"Màster Universitari en Enginyeria Informàtica","COMPLEMENTS DE FORMACIÓ",{"curs_pla":21,"translations":32},[33],{"grau_master":34,"tipass":17,"modalitat":18,"nomes_examen":19},"Programa Acadèmic de Recorregut Successiu - Enginyeria Informàtica",[36,40],{"id_clase_activ":37,"credits":38,"grups":39},"TEORIA","  3.0",1,{"id_clase_activ":41,"credits":38,"grups":42},"PRALAB",2,"TORRES MONTIEL, EDUARD",[45,52,58],{"Professorat_id":46,"credits_ass":49,"credits":50,"percentatge":51},{"first_name":47,"last_name":48},"JOSEP","ALÒS PASCUAL","9","1,5","CAT:   17%",{"Professorat_id":53,"credits_ass":49,"credits":56,"percentatge":57},{"first_name":54,"last_name":55},"GERARD JORDI","MOR MARTINEZ","4,5","CAT:   50%",{"Professorat_id":59,"credits_ass":49,"credits":21,"percentatge":62},{"first_name":60,"last_name":61},"EDUARD","TORRES MONTIEL","CAT:   33%",[64,68,72],{"Professorat_id":65,"tutories_translations":67},{"first_name":47,"last_name":48,"email":66},"josep.alos@udl.cat",[],{"Professorat_id":69,"tutories_translations":71},{"first_name":54,"last_name":55,"email":70},"gerard.mor@udl.cat",[],{"Professorat_id":73,"tutories_translations":75},{"first_name":60,"last_name":61,"email":74},"eduard.torres@udl.cat",[],[77],{"departament":78,"denominacio":79,"semestre":80},"ENGINYERIA INFORMÀTICA I DISSENY DIGITAL","INTEL·LIGÈNCIA ARTIFICIAL","1r SEMESTRE",[82],{"INFO_COMPLEMENTARIA":83,"CONTINGUTS":84,"EIXOS":85,"PLA_DESENVOLUPAMENT":86,"SISTEMA_AVALUACIO":87,"BIBLIOGRAFIA":88},"\u003Cp>Per a qualsevol dubte i/o q&uuml;esti&oacute;&nbsp;podeu enviar un correu electr&ograve;nic al professor de l&#39;assignatura.\u003C/p>\r\n","\u003Cp>El contingut del curs &eacute;s el seg&uuml;ent:\u003C/p>\r\n\r\n\u003Cp>1. Introducci&oacute; a la intel&middot;lig&egrave;ncia artificial\u003C/p>\r\n\r\n\u003Cp>2. Algorismes de cerca: cerca no informada i informada\u003C/p>\r\n\r\n\u003Cul>\r\n\t\u003Cli>Algorismes&nbsp;de cerca&nbsp;no informada: DFS, BFS, IDS\u003C/li>\r\n\t\u003Cli>Algorismes&nbsp;de cerca&nbsp;informada: UCS, BestH, A*\u003C/li>\r\n\u003C/ul>\r\n\r\n\u003Cp>3. Aprenentatge autom&agrave;tic: aprenentatge supervisat i no supervisat\u003C/p>\r\n\r\n\u003Cul>\r\n\t\u003Cli>Algorismes&nbsp;d&#39;aprenentatge&nbsp;supervisat: aprenentatge&nbsp;Bayesi&agrave;, arbres&nbsp;de decisi&oacute;\u003C/li>\r\n\t\u003Cli>Algorismes&nbsp;d&#39;aprenentatge&nbsp;no supervisat: clustering jer&agrave;rquic, k-means.\u003C/li>\r\n\u003C/ul>\r\n","\u003Cp>Cada setmana l&#39;estudiant assisteix a 2 hores amb el Grup Gran i a 2&nbsp;hores amb el Grup Mitj&agrave;.\u003C/p>\r\n\r\n\u003Cp>Les sessions amb Grup Mitj&agrave; s&#39;imparteixen al laboratori.\u003C/p>\r\n\r\n\u003Cp>En les sessions de Grup Gran es presenten els temes que es poden consultar a l&#39;apartat de continguts.&nbsp;Incorporen exemples il&middot;lustratius i propostes de problemes per resoldre en les classes de laboratori.\u003C/p>\r\n\r\n\u003Cp>En les sessions de Grup Mitj&agrave; es presenten problemes i s&#39;analitzen les solucions proposades.\u003C/p>\r\n\r\n\u003Cp>En les sessions de Grup Mitj&agrave; tamb&eacute; es poden presentar les pr&agrave;ctiques de l&#39;assignatura i es realitza el treball de laboratori corresponent.\u003C/p>\r\n\r\n\u003Cp>A les classes de laboratori es resolen els problemes proposats. Tamb&eacute;&nbsp;s&#39;implementen els algorismes presentats en la classe te&ograve;rica. En una primera fase l&#39;alumne observa com el professor implementa un algorisme i com avalua la seva correcci&oacute; i&nbsp;efici&egrave;ncia. En una segona fase l&#39;alumne comen&ccedil;a a resoldre la pr&agrave;ctica proposada.\u003C/p>\r\n\r\n\u003Cp>El treball aut&ograve;nom de l&#39;estudiant consisteix en la resoluci&oacute; dels exercicis proposats i les tasques de pr&agrave;ctiques quan aix&iacute; s&#39;indiqui.\u003C/p>\r\n\r\n\u003Cp>El llenguatge de programaci&oacute; &eacute;s Python. La qualitat del codi &eacute;s un aspecte rellevant.\u003C/p>\r\n","\u003Ctable style=\"width: 670px;\" cellspacing=\"0\" cellpadding=\"4\">\n\u003Ctbody>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>\u003Cstrong>Sem\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>\u003Cstrong>Descripci&oacute;\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>\u003Cstrong>Activitat Presencial GG\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>\u003Cstrong>Activitat Presencial GM\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp style=\"margin-right: -0.04in;\">\u003Cstrong>Treball aut&ograve;nom\u003C/strong>\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>1\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Introducci&oacute; a la intel.lig&egrave;ncia artificial\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T1- Introducci&oacute;&nbsp;a la intel.lig&egrave;ncia artificial\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>&nbsp;\u003C/p>\nTutorial Python\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Consultar bibliografia i programa\u003C/p>\n\u003Cp>Tutorial Python\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>2\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca no informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T2- Algoritmes de cerca\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca no informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T2 - Algoritmes de cerca\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>Problemes T2\u003C/p>\n\u003Cp>\u003Cstrong>Presentaci&oacute; Pr&agrave;ctica1: (P1)\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P1\u003C/p>\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>4\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca no informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T2- Algoritmes&nbsp;de cerca\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>P1\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P1\u003C/p>\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>5\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T2- Algoritmes&nbsp;de cerca\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">P1\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P1\u003C/p>\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>6\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T2- Algoritmes&nbsp;de cerca\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>P1\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P1\u003C/p>\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>7\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca informada&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>\u003Cstrong>Entrega P1\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>8\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Cerca informada\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">Resoluci&oacute; dubtes T2\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Problemes T2\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>9\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>\u003Cstrong>1\u003C/strong>\u003Csup>\u003Cstrong>er\u003C/strong>\u003C/sup>\u003Cstrong> Parcial\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Estudiar\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>10\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentatge supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">&nbsp;\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>11\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentatge supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>\u003Cstrong>Presentaci&oacute; Pr&agrave;ctica2 (P2)\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>12\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentage supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>13\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentage supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>14\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentage no supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3- Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>P2\u003C/p>\n\u003Cp>Problemes T3\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>15\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>Aprenentage no supervisat\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>T3 - Aprenentatge autom&agrave;tic\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>\u003Cstrong>Entrega P2\u003C/strong>\u003C/p>\n\u003Cp>Resoluci&oacute; dubtes T3\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Problemes\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>16\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>\u003Cstrong>2\u003C/strong>\u003Csup>\u003Cstrong>on\u003C/strong>\u003C/sup>\u003Cstrong> Parcial\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Estudiar\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd style=\"width: 30.25px;\">\n\u003Cp>17\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 152.2px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 163.75px;\">\n\u003Cp>\u003Cstrong>2\u003C/strong>\u003Csup>\u003Cstrong>on\u003C/strong>\u003C/sup>\u003Cstrong> Parcial\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 123.667px;\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003Ctd style=\"width: 132.333px;\">\n\u003Cp>Estudiar\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003C/tbody>\n\u003C/table>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>&nbsp;\u003C/p>\n\u003Ctable id=\"_idJsp3__idJsp50\" class=\"myFaces_panelTabbedPane tabPanel\" style=\"border-spacing: 0px; border-style: none; empty-cells: show; font-family: times; padding: 0px; width: 1596px;\" cellspacing=\"0\">\u003C/table>","\u003Cp>Taula. Activitats d&rsquo;avaluaci&oacute;\u003C/p>\n\u003Ctable style=\"width: 666px;\" cellspacing=\"1\" cellpadding=\"7\">\n\u003Ctbody>\n\u003Ctr>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Acr.\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Activitats d&rsquo;avaluaci&oacute;\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Ponderaci&oacute;\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Nota M&iacute;nima\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>En grup\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Obligatoria\u003C/strong>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>\u003Cstrong>Recuperable\u003C/strong>\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.02in; margin-right: -0.08in;\">\u003Cem>PE1\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.12in;\">\u003Cem>Examen 1\u003C/em>\u003Csup>\u003Cem>er\u003C/em>\u003C/sup>\u003Cem> Parcial\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>25%\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>NO\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.02in; margin-right: -0.08in;\">\u003Cem>PE2\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.12in;\">\u003Cem>Examen 2\u003C/em>\u003Csup>\u003Cem>on\u003C/em>\u003C/sup>\u003Cem> Parcial\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>25%\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>NO\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.02in; margin-right: -0.08in;\">\u003Cem>P1\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.12in;\">\u003Cem>Pr&agrave;ctica1 \u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>25%\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>SI (&lt;=2)\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.02in; margin-right: -0.08in;\">\u003Cem>P2\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.12in;\">\u003Cem>Pr&agrave;ctica2 \u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>25%\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>SI (&lt;=2)\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.02in; margin-right: -0.08in;\">\u003Cem>PCL\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp style=\"margin-left: 0.12in;\">\u003Cem>Participaci&oacute; Classe\u003C/em>\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>0.5 punts\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003Ctd>\n\u003Cp>NO\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd colspan=\"7\">\n\u003Cp>&nbsp;\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003Ctr>\n\u003Ctd colspan=\"7\">\n\u003Cp>\u003Cstrong>NotaFinal\u003C/strong> = 0,25*PE1 + 0,25*PE2 + 0,25*P1 + 0,25*P2 + 0,05*PCL\u003C/p>\n\u003C/td>\n\u003C/tr>\n\u003C/tbody>\n\u003C/table>\n\u003Cp>\u003Cstrong>Descripci&oacute; detallada:\u003C/strong>\u003C/p>\n\u003Cp>\u003Cstrong>Activitat \u003C/strong>Prova escrita PE1\u003C/p>\n\u003Cp>Setmana 9\u003C/p>\n\u003Cp>\u003Cstrong>Percentatge \u003C/strong>25% \u003Cstrong>Realitzaci&oacute; \u003C/strong>Individual\u003C/p>\n\u003Cp>\u003Cstrong>Avaluaci&oacute;: \u003C/strong>La prova escrita s'avaluar&agrave; sobre 10 punts.\u003C/p>\n\u003Cp>\u003Cstrong>Objectius\u003C/strong>\u003C/p>\n\u003Cul>\n\u003Cli>Dissenyar, implementar i avaluar algorismes de cerca&nbsp;no informada i&nbsp;informada caracterizant les seves complexitats en espai i temps\u003C/li>\n\u003Cli>Seleccionar heur&iacute;stiques i implementar les funcions d'avaluaci&oacute; corresponents per algorismes de&nbsp;cerca\u003C/li>\n\u003Cli>Abstreure i representar problemes de cerca\u003C/li>\n\u003Cli>Avaluar algorismes de cerca no informada i informada caracteritzant les seves complexitats en&nbsp;espai i temps\u003C/li>\n\u003C/ul>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>\u003Cstrong>Activitat \u003C/strong>Prova escrita PE2\u003C/p>\n\u003Cp>Setmanes 16-17\u003C/p>\n\u003Cp>\u003Cstrong>Percentatge \u003C/strong>25% \u003Cstrong>Realitzaci&oacute; \u003C/strong>Individual\u003C/p>\n\u003Cp>\u003Cstrong>Avaluaci&oacute;: \u003C/strong>La prova escrita s'avaluar&agrave;&nbsp;sobre 10 punts.\u003C/p>\n\u003Cp>\u003Cstrong>Objectius\u003C/strong>\u003C/p>\n\u003Cul>\n\u003Cli>Avaluar i implementar algorismes d'aprenentatge supervisat i no supervisat.\u003C/li>\n\u003Cli>Seleccionar la t&egrave;cnica m&eacute;s apropiada d'aprenentatge supervisat en funci&oacute; del domini.\u003C/li>\n\u003C/ul>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>\u003Cstrong>Activitat \u003C/strong>Pr&agrave;ctica P1\u003C/p>\n\u003Cp>Setmana 7\u003C/p>\n\u003Cp>\u003Cstrong>Percentatge \u003C/strong>25% \u003Cstrong>Realitzaci&oacute; \u003C/strong>Individual o en grup\u003C/p>\n\u003Cp>\u003Cstrong>Avaluaci&oacute;: \u003C/strong>La pr&agrave;ctica s'avaluar&agrave; sobre 10 punts.\u003C/p>\n\u003Cp>La pr&agrave;ctica t&eacute; una &uacute;nica data de lliurament. La nota obtinguda no es pot recuperar.\u003C/p>\n\u003Cp>\u003Cstrong>Objectius\u003C/strong>\u003C/p>\n\u003Cul>\n\u003Cli>Dissenyar, implementar i avaluar algorismes de cerca no informada i informada.\u003C/li>\n\u003Cli>Seleccionar heur&iacute;stiques i implementar les funcions d'avaluaci&oacute; corresponents per algorismes de&nbsp;cerca.\u003C/li>\n\u003Cli>Avaluar algorismes de cerca no informada i informada caracteritzant les seves complexitats en&nbsp;espai i temps.\u003C/li>\n\u003Cli>Redactar documents que descriguin l'arquitectura, disseny i implementaci&oacute; d'un&nbsp;component d'un sistema intel&middot;ligent.\u003Cbr>&nbsp;\u003C/li>\n\u003C/ul>\n\u003Cp>\u003Cstrong>Activitat \u003C/strong>Pr&agrave;ctica P2\u003C/p>\n\u003Cp>Setmana 15\u003C/p>\n\u003Cp>\u003Cstrong>Percentatge \u003C/strong>25% \u003Cstrong>Car&agrave;cter \u003C/strong>Obligatori \u003Cstrong>Realitzaci&oacute; \u003C/strong>Individual o en grup\u003C/p>\n\u003Cp>\u003Cstrong>Avaluaci&oacute;: \u003C/strong>La pr&agrave;ctica s'avaluar&agrave; sobre 10 punts.\u003C/p>\n\u003Cp>La pr&agrave;ctica t&eacute; una &uacute;nica data de lliurament. La nota obtinguda no es pot recuperar.\u003C/p>\n\u003Cp>\u003Cstrong>Objectius\u003C/strong>\u003C/p>\n\u003Cul>\n\u003Cli>Avaluar i implementar algorismes d'aprenentatge supervisat.\u003C/li>\n\u003Cli>Seleccionar la t&egrave;cnica m&eacute;s apropiada d'aprenentatge supervisat en funci&oacute; del domini.\u003C/li>\n\u003Cli>Redactar documents que descriguin l'arquitectura, disseny i implementaci&oacute; d'un&nbsp;component&nbsp;d'un sistema intel&middot;ligent.\u003C/li>\n\u003C/ul>\n\u003Cp>\u003Cstrong>Sobre l'&uacute;s indegut de la Intel&middot;lig&egrave;ncia Artificial Generativa:\u003C/strong>\u003C/p>\n\u003Cp>\u003Cspan class=\"translatable-message\">Davant la possibilitat de l'&uacute;s per part dels estudiants d'eines d'IA generativa en les activitat de l'assignatura, el professor es reserva el dret de fer una revisi&oacute; individual per comprovar si els estudiants comprenen la sol&middot;luci&oacute; entregada.\u003C/span>\u003C/p>\n\u003Cp>Les eines d&rsquo;Intel&middot;lig&egrave;ncia Artificial Generativa poden ser un recurs valu&oacute;s per refor&ccedil;ar l&rsquo;aprenentatge i optimitzar tasques de suport. Tanmateix, no poden substituir les aportacions personals, la reflexi&oacute; cr&iacute;tica ni la creativitat pr&ograve;pia que es requereixen en el treball acad&egrave;mic.\u003C/p>\n\u003Cp>No est&agrave; perm&egrave;s l'&uacute;s d'aquestes eines per solucionar les activitats d'avaluaci&oacute;.\u003C/p>\n\u003Cp>L&rsquo;&uacute;s indegut d'aquestes eines pot constituir frau acad&egrave;mic i comportar conseq&uuml;&egrave;ncies disciplin&agrave;ries, d&rsquo;acord amb la Normativa de Conviv&egrave;ncia de la UdL.\u003C/p>\n\u003Cp>\u003Cstrong>Criteri d'assignaci&oacute; de matr&iacute;cules d'honor:\u003C/strong>\u003C/p>\n\u003Cp>Per a obtenir una matr&iacute;cula d'honor, &eacute;s necessari complir les seg&uuml;ents condicions:\u003C/p>\n\u003Col start=\"1\">\n\u003Cli>Totes les proves escrites qualificades amb una nota igual o superior a 9.\u003C/li>\n\u003Cli>Nota final igual o superior a 9.\u003C/li>\n\u003C/ol>\n\u003Cp>De tot l'alumnat que compleixi les condicions, s'assignaran les matr&iacute;cules d'honor disponibles per ordre de nota final m&eacute;s alta.\u003C/p>\n\u003Cp>\u003Cstrong>Avaluaci&oacute; alternativa\u003C/strong>&nbsp;(estudiants que renuncien a l'avaluaci&oacute; continua):\u003C/p>\n\u003Cp>L'estudiant que compti amb el vistiplau per ser avaluat mitjan&ccedil;ant avaluaci&oacute; alternativa (vegeu requisits i procediment a la normativa d'avaluaci&oacute;) haur&agrave; de fer les seg&uuml;ents activitats.\u003C/p>\n\u003Cul>\n\u003Cli>\u003Cstrong>Examen &uacute;nic\u003C/strong>&nbsp;(100%): Recuperable.&nbsp;Data de realitzaci&oacute;: la data per a la realitzaci&oacute; de l'examen del 2n parcial fixada per l'EPS.&nbsp;Aquest&nbsp;examen consisteix en una prova escrita de tot el temari de l'assignatura.\u003C/li>\n\u003Cli>\u003Cstrong>Recuperaci&oacute; de l'examen &uacute;nic\u003C/strong>&nbsp;(100%):&nbsp;Data de realitzaci&oacute;: la data per a la realitzaci&oacute; de l'examen de&nbsp;recuperaci&oacute;&nbsp;fixada per l'EPS. La realitzaci&oacute; de la recuperaci&oacute; de l'examen&nbsp;no condiciona la qualificaci&oacute; m&agrave;xima assolible en l'assignatura.\u003C/li>\n\u003C/ul>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>&nbsp;\u003C/p>\n\u003Cp>&nbsp;\u003C/p>","\u003Cp>- Artificial Intelligence: A Modern Approach\u003C/p>\r\n\r\n\u003Cp>&nbsp; Stuart. J. Russell and Peter. Norvig\u003C/p>\r\n\r\n\u003Cp>&nbsp; Prentice Hall, 2009\u003C/p>\r\n\r\n\u003Cp>&nbsp;\u003C/p>\r\n\r\n\u003Cp>- Essentials of Artificial Intelligence\u003C/p>\r\n\r\n\u003Cp>&nbsp; Matt Ginsberg\u003C/p>\r\n\r\n\u003Cp>&nbsp; Morgan Kaufmann Pub, 1993\u003C/p>\r\n\r\n\u003Cp>&nbsp;\u003C/p>\r\n\r\n\u003Cp>- Handbook of Satisfiability\u003C/p>\r\n\r\n\u003Cp>&nbsp; Biere, Armin and Heule, Marijn J. H. and van Maaren, Hans and Walsh, Toby\u003C/p>\r\n\r\n\u003Cp>&nbsp; IOS Press,&nbsp; 2009\u003C/p>\r\n\r\n\u003Cp>&nbsp;\u003C/p>\r\n\r\n\u003Cp>- Data Mining: Practical Machine Learning Tools and Techniques\u003C/p>\r\n\r\n\u003Cp>&nbsp; Ian H. Witten and Eibe Frank\u003C/p>\r\n\r\n\u003Cp>&nbsp; Morgan Kaufmann, 2005\u003C/p>\r\n",[],[91,98,105],{"COM_id":92},{"id":93,"COM_translations":94},"2026-27_G52_EPS12",[95,97],{"descripcio":96},"Tenir motivació per la qualitat i la millora continua.",{"descripcio":96},{"COM_id":99},{"id":100,"COM_translations":101},"2026-27_G52_EPS6",[102,104],{"descripcio":103},"Capacitat d'anàlisi i síntesi.",{"descripcio":103},{"COM_id":106},{"id":107,"COM_translations":108},"2026-27_G52_GII-CRI15",[109,111],{"descripcio":110},"Coneixement, administració i manteniment sistemes, serveis i aplicacions informàtiques.",{"descripcio":110},{"$snuxt-i18n-meta":113},{},["Set"],{"tUOzb6gHiS":7},true,"/ca/html/2026-27_102020"]</script>
+<script>window.__NUXT__={};window.__NUXT__.config={public:{i18n:{baseUrl:"",defaultLocale:"ca",defaultDirection:"ltr",strategy:"prefix_and_default",lazy:false,rootRedirect:"",routesNameSeparator:"___",defaultLocaleRouteNameSuffix:"default",skipSettingLocaleOnNavigate:false,differentDomains:false,trailingSlash:false,configLocales:[{code:"ca",iso:"ca-ES",name:"Català"},{code:"es",iso:"es-ES",name:"Español"},{code:"en",iso:"en-US",name:"English"}],locales:{ca:{domain:""},es:{domain:""},en:{domain:""}},detectBrowserLanguage:{alwaysRedirect:false,cookieCrossOrigin:false,cookieDomain:"",cookieKey:"i18n_redirected",cookieSecure:false,fallbackLocale:"",redirectOn:"root",useCookie:true},experimental:{localeDetector:"",switchLocalePathLinkSSR:false,autoImportTranslationFunctions:false}}},app:{baseURL:"/",buildAssetsDir:"/_nuxt/",cdnURL:""}}</script></body></html>

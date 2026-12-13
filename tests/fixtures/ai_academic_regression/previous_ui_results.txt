@@ -1,0 +1,601 @@
+
+Skip to main content
+🎓Erasmus Course Advisor
+✓   Preferences
+✓   Course selection
+3   Recommendations
+Your Course Recommendations
+
+Review academic fit, practical suitability and the evidence behind each result.
+
+Result mode: Live Gemini semantic analysis · gemini-3.1-flash-lite · Recommendations do not guarantee official academic recognition.
+
+BEST FEASIBLE ACADEMIC MATCH
+Machine Learning
+
+Academic compatibility
+
+57/100
+
+Strong relationship · Assessed
+
+BEST FEASIBLE BALANCE
+Machine Learning
+
+Preference-weighted utility
+
+69/100
+Candidate comparison
+Rank	Course	ECTS	Academic fit	Relevance	Overlap ECTS	Erasmus fit	Utility	Workload
+1	Machine Learning	5	57/100	Strong relationship	2–3 host ECTS · estimate	90/100	69	140 h · 28 h/ECTS
+2	Computer Networks	6	9/100	No meaningful relationship	Cannot reliably estimate	77/100	33	168 h · 28 h/ECTS
+3	Computability and Complexity	5	10/100	No meaningful relationship	Cannot reliably estimate	51/100	24	140 h · 28 h/ECTS
+4	Artificial Intelligence	5	Insufficient evidence	Insufficient evidence	Cannot reliably estimate	41/100	—	140 h · 28 h/ECTS
+
+1. Machine Learning · Academic 57 / Erasmus 90 · Medium confidence
+Practical course profile
+
+Documented workload: 140 h · 28 h/ECTS (total student workload). Attendance details are incomplete; do not assume the course is flexible. Assessment is mainly exam. Weighting is not stated.
+
+Academic compatibility
+
+57/100
+
+Erasmus suitability
+
+90/100
+
+Workload
+
+140 h
+
+28 h/ECTS
+
+Attendance
+
+Unverified
+
+Assessment: Exam · Inconsistent weighting total (50%)
+
+Advantages: Assessment format is documented as exam.
+
+Important unknowns: course-specific attendance policy, mobility availability
+Academic compatibility
+
+Academic relevance: Strong relationship · assessment Assessed.
+
+Plausible academic match for further review.
+
+This MENDELU course is a solid match for the machine learning component of the UdL course. However, it completely ignores the search algorithm fundamentals (DFS, BFS, A*, etc.) that make up half the UdL course. It's a strong fit if you're interested in ML, but you'll miss the foundational search theory.
+
+Ects Content Overlap · 50% weight
+
+50/100
+
+Content · 22.2% weight
+
+65/100
+
+Topics · 16.7% weight
+
+60/100
+
+Outcomes
+
+Not assessed
+
+Explicit course-specific learning outcomes are missing from at least one course.
+
+Level · 5.6% weight
+
+60/100
+
+Ects Volume · 5.6% weight
+
+83/100
+
+ECTS content overlap: 2–3 host ECTS · estimate · Model-based estimate.
+
+Overlap evidence: The MENDELU course 'Machine Learning' covers the entirety of the home course's 'Aprenentatge automàtic' module (supervisat, Bayesià, arbres, clustering, k-means). — INTEL·LIGÈNCIA ARTIFICIAL _ Guia docent - Universitat de Lleida (UdL).htm · section: Continguts fonamentals de l'assignatura, Course syllabus ENA-SU - Machine Learning (FBE - WS 2026_2027).htm · Table 3
+
+Home-course content covered: 50% · host-course content relevant: 50%.
+
+Overlap method: The UdL course has two main pillars: search algorithms and machine learning. Since the MENDELU course focus is exclusively on the latter, we estimate overlap based on the proportion of shared ML topics relative to the total syllabus, moderated by the relative weight of search vs. ML in the UdL syllabus.
+
+Components not assessed: outcomes
+
+Confidence limits: Overlapping credits rely on a model estimate from syllabus structure, not an official allocation. Course-specific learning outcomes are missing from at least one syllabus.
+
+Overlapping topics: Aprenentatge supervisat, Aprenentatge Bayesià, Arbres de decisió, Clustering (k-means, jeràrquic)
+
+Important topics not documented in candidate syllabus: Algorismes de cerca: DFS, BFS, IDS, UCS, BestH, A*
+
+Learning-outcome differences: No specific difference identified.
+Erasmus suitability
+
+Suitability 90/100 · utility 69/100 (Academic compatibility and Erasmus suitability).
+
+Preference criteria evaluated: 1 of 3 selected · Limited evidence.
+
+Cannot verify: attendance, workload
+
+Effective preference weights: assessment 100%
+
+Mobility status: Unknown.
+Difficulty and workload
+
+Difficulty: Medium. No documented basis to estimate difficulty.
+
+Workload: Medium. No documented basis to estimate workload.
+
+UdL: hours not documented (scope not specified).
+
+MENDELU: 140 h (total student workload; 5 ECTS · 28.0 h/ECTS).
+
+The documented hour totals cannot be directly compared because their scopes are missing or different.
+
+A per-ECTS intensity comparison is unavailable because hours or positive ECTS are missing.
+Assessment and attendance
+
+Assessment format: Exam · Inconsistent weighting total (50%).
+
+Final oral exam · final_exam · weight not displayed because the distribution is incomplete
+
+Source: Course syllabus ENA-SU - Machine Learning (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment source: Course syllabus ENA-SU - Machine Learning (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment weighting: Inconsistent weighting total (50%)
+
+Course-specific attendance requirements are not stated. MENDELU's general exchange-student guidance traditionally allows a maximum of two absences per course. Please confirm the exact policy with the lecturer.
+
+Absence guidance: MENDELU's general Study and Examination Regulations require students to excuse illness or other obstacles and provide evidence within seven days. PEF faculty guidance says illness-related absences require a doctor's note and gives university representation as an example of another ground. Accepted grounds and procedures can vary by faculty and course. Informing a lecturer alone does not establish that an absence is formally excused; ask the lecturer how to compensate for a longer absence.
+
+Attendance source: {'label': 'MENDELU exchange-student academic schedule', 'url': 'https://international.mendelu.cz/en/schedule/', 'scope': 'University-level exchange guidance'}; {'label': 'MENDELU exchange-student visa guidance', 'url': 'https://international.mendelu.cz/en/exchange-student/visa/', 'scope': 'University-level exchange guidance'}
+Challenges, warnings and missing information
+
+Inconsistent weighting total (50%); the score uses unweighted component counts.; Cannot verify attendance flexibility: course-specific attendance policy is not documented.; Cannot verify the workload preference: qualitative workload is not documented.; Home course does not document course-specific learning outcomes; that dimension will remain unavailable.; Candidate course does not document course-specific learning outcomes; that dimension will remain unavailable.; Mobility availability is not stated in the syllabus.; Missing course information: learning outcomes.; Course-specific attendance rules are not stated; the general MENDELU guideline needs confirmation with the lecturer.
+Source evidence
+
+Inspect extracted course information and sources
+
+Gemini request timing and size
+
+2. Computer Networks · Academic 9 / Erasmus 77 · Low confidence
+Practical course profile
+
+Documented workload: 168 h · 28 h/ECTS (total student workload). Attendance details are incomplete; do not assume the course is flexible. Assessment is mainly exam.
+
+Academic compatibility
+
+9/100
+
+Erasmus suitability
+
+77/100
+
+Workload
+
+168 h
+
+28 h/ECTS
+
+Attendance
+
+Unverified
+
+Assessment: Exam · exam 100%
+
+Advantages: Assessment format is documented as exam.
+
+Important unknowns: course-specific attendance policy, mobility availability
+Academic compatibility
+
+Academic relevance: No meaningful relationship · assessment Assessed.
+
+Not a plausible academic match based on documented content.
+
+Computer networking has nothing to do with the AI topics presented in the home course.
+
+Ects Content Overlap · 50% weight
+
+0/100
+
+Content · 22.2% weight
+
+5/100
+
+Topics · 16.7% weight
+
+0/100
+
+Outcomes
+
+Not assessed
+
+Explicit course-specific learning outcomes are missing from at least one course.
+
+Level · 5.6% weight
+
+40/100
+
+Ects Volume · 5.6% weight
+
+100/100
+
+ECTS content overlap: Cannot reliably estimate · Cannot reliably estimate.
+
+Overlap evidence: Course focuses exclusively on network protocols, layers, and infrastructure. — Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · Table 3
+
+Home-course content covered: Not assessed · host-course content relevant: Not assessed.
+
+Overlap method: Cannot reliably estimate from the submitted syllabus detail.
+
+Components not assessed: outcomes
+
+Confidence limits: No defensible host-credit overlap estimate is available. Course-specific learning outcomes are missing from at least one syllabus.
+
+Overlapping topics: No clear overlap established.
+
+Important topics not documented in candidate syllabus: Introducció a la IA, Algorismes de cerca, Aprenentatge automàtic
+
+Learning-outcome differences: No specific difference identified.
+Erasmus suitability
+
+Suitability 77/100 · utility 33/100 (Academic compatibility and Erasmus suitability).
+
+Preference criteria evaluated: 1 of 3 selected · Limited evidence.
+
+Cannot verify: attendance, workload
+
+Effective preference weights: assessment 100%
+
+Mobility status: Unknown.
+Difficulty and workload
+
+Difficulty: Unknown. No documented basis to estimate difficulty.
+
+Workload: Unknown. No documented basis to estimate workload.
+
+UdL: hours not documented (scope not specified).
+
+MENDELU: 168 h (total student workload; 6 ECTS · 28.0 h/ECTS).
+
+The documented hour totals cannot be directly compared because their scopes are missing or different.
+
+A per-ECTS intensity comparison is unavailable because hours or positive ECTS are missing.
+Assessment and attendance
+
+Assessment format: Exam · Complete.
+
+Pass requirement — Final examination: 40% minimum. Not a final-grade weighting.
+
+    Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · assessment requirements
+
+Pass requirement — Final examination: 60% minimum. Not a final-grade weighting.
+
+    Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · assessment requirements
+
+Pass requirement — Final examination: 20% minimum. Not a final-grade weighting.
+
+    Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · assessment requirements
+
+Pass requirement — Final examination: 100% minimum. Not a final-grade weighting.
+
+    Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · assessment requirements
+
+Mid-term test(s) · midterm_exam · 20%
+
+Source: Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Final test · final_exam · 40%
+
+Source: Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Passing practical final exam · final_exam · 40%
+
+Source: Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment source: Course syllabus EBA-PS - Computer Networks (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Course-specific attendance requirements are not stated. MENDELU's general exchange-student guidance traditionally allows a maximum of two absences per course. Please confirm the exact policy with the lecturer.
+
+Examination requirements: lar testing 42 h elaboration of reports 28 h Total 168 h Assessment methods: Seminar e-tests (c. 20% course assessment share), final seminar test - written and practical tasks (c. 40% course assessment share), final exam test - written/theory (c. 40% course assessment share). The 60% success rate required in each block, which corresponds to the E mark. Assessme course assessment share), final seminar test - written and practical tasks (c. 40% course assessment share), final exam test - written/theory (c. 40% course assessment share). The 60% success rate required in each block, which corresponds to the E mark. Assessment criteria ratio: Requirement type Daily attendance Mid-term test(s) 20 % Final test 40 % Passing pr urse assessment share). The 60% success rate required in each block, which corresponds to the E mark. Assessment criteria ratio: Requirement type Daily attendance Mid-term test(s) 20 % Final test 40 % Passing practical final exam 40 % Total 100 % Recomended reading and other learning resources: Basic: CISCO, Inc. 2019. Cisco Networking Academy. CCNA R&S: Introdu block, which corresponds to the E mark. Assessment criteria ratio: Requirement type Daily attendance Mid-term test(s) 20 % Final test 40 % Passing practical final exam 40 % Total 100 % Recomended reading and other learning resources: Basic: CISCO, Inc. 2019. Cisco Networking Academy. CCNA R&S: Introduction to Networks. http://www.netacad.com . Recommended: ODOM,
+
+Absence guidance: MENDELU's general Study and Examination Regulations require students to excuse illness or other obstacles and provide evidence within seven days. PEF faculty guidance says illness-related absences require a doctor's note and gives university representation as an example of another ground. Accepted grounds and procedures can vary by faculty and course. Informing a lecturer alone does not establish that an absence is formally excused; ask the lecturer how to compensate for a longer absence.
+
+Attendance source: {'label': 'MENDELU exchange-student academic schedule', 'url': 'https://international.mendelu.cz/en/schedule/', 'scope': 'University-level exchange guidance'}; {'label': 'MENDELU exchange-student visa guidance', 'url': 'https://international.mendelu.cz/en/exchange-student/visa/', 'scope': 'University-level exchange guidance'}
+Challenges, warnings and missing information
+
+Preference fit is partial (80/100 documented assessment weighting).; Cannot verify attendance flexibility: course-specific attendance policy is not documented.; Cannot verify the workload preference: qualitative workload is not documented.; Home course does not document course-specific learning outcomes; that dimension will remain unavailable.; Candidate course does not document course-specific learning outcomes; that dimension will remain unavailable.; Mobility availability is not stated in the syllabus.; Missing course information: learning outcomes.; Course-specific attendance rules are not stated; the general MENDELU guideline needs confirmation with the lecturer.
+Source evidence
+
+Inspect extracted course information and sources
+
+Gemini request timing and size
+
+3. Computability and Complexity · Academic 10 / Erasmus 51 · Low confidence
+Practical course profile
+
+Documented workload: 140 h · 28 h/ECTS (total student workload). Attendance details are incomplete; do not assume the course is flexible. Assessment is mainly exam.
+
+Academic compatibility
+
+10/100
+
+Erasmus suitability
+
+51/100
+
+Workload
+
+140 h
+
+28 h/ECTS
+
+Attendance
+
+Unverified
+
+Assessment: Exam · exam 100%
+
+Advantages: Assessment format is documented as exam.
+
+Important unknowns: course-specific attendance policy, mobility availability
+Academic compatibility
+
+Academic relevance: No meaningful relationship · assessment Assessed.
+
+Not a plausible academic match based on documented content.
+
+This course covers computational theory and complexity classes. It has zero overlap with the core contents of an AI course.
+
+Ects Content Overlap · 50% weight
+
+0/100
+
+Content · 22.2% weight
+
+10/100
+
+Topics · 16.7% weight
+
+0/100
+
+Outcomes
+
+Not assessed
+
+Explicit course-specific learning outcomes are missing from at least one course.
+
+Level · 5.6% weight
+
+60/100
+
+Ects Volume · 5.6% weight
+
+83/100
+
+ECTS content overlap: Cannot reliably estimate · Cannot reliably estimate.
+
+Overlap evidence: Course focuses exclusively on theoretical computer science foundations (Turing machines, complexity classes) rather than AI or machine learning. — Course syllabus ENA-VAS - Computability and Complexity (FBE - WS 2026_2027).htm · Table 3
+
+Home-course content covered: Not assessed · host-course content relevant: Not assessed.
+
+Overlap method: Cannot reliably estimate from the submitted syllabus detail.
+
+Components not assessed: outcomes
+
+Confidence limits: No defensible host-credit overlap estimate is available. Course-specific learning outcomes are missing from at least one syllabus.
+
+Overlapping topics: No clear overlap established.
+
+Important topics not documented in candidate syllabus: Introducció a la IA, Algorismes de cerca, Aprenentatge automàtic
+
+Learning-outcome differences: No specific difference identified.
+Erasmus suitability
+
+Suitability 51/100 · utility 24/100 (Academic compatibility and Erasmus suitability).
+
+Preference criteria evaluated: 1 of 3 selected · Limited evidence.
+
+Cannot verify: attendance, workload
+
+Effective preference weights: assessment 100%
+
+Mobility status: Unknown.
+Difficulty and workload
+
+Difficulty: Unknown. No documented basis to estimate difficulty.
+
+Workload: Unknown. No documented basis to estimate workload.
+
+UdL: hours not documented (scope not specified).
+
+MENDELU: 140 h (total student workload; 5 ECTS · 28.0 h/ECTS).
+
+The documented hour totals cannot be directly compared because their scopes are missing or different.
+
+A per-ECTS intensity comparison is unavailable because hours or positive ECTS are missing.
+Assessment and attendance
+
+Assessment format: Exam · Complete.
+
+Mid-term test(s) · midterm_exam · 60%
+
+Source: Course syllabus ENA-VAS - Computability and Complexity (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Final oral exam · final_exam · 40%
+
+Source: Course syllabus ENA-VAS - Computability and Complexity (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment source: Course syllabus ENA-VAS - Computability and Complexity (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Course-specific attendance requirements are not stated. MENDELU's general exchange-student guidance traditionally allows a maximum of two absences per course. Please confirm the exact policy with the lecturer.
+
+Absence guidance: MENDELU's general Study and Examination Regulations require students to excuse illness or other obstacles and provide evidence within seven days. PEF faculty guidance says illness-related absences require a doctor's note and gives university representation as an example of another ground. Accepted grounds and procedures can vary by faculty and course. Informing a lecturer alone does not establish that an absence is formally excused; ask the lecturer how to compensate for a longer absence.
+
+Attendance source: {'label': 'MENDELU exchange-student academic schedule', 'url': 'https://international.mendelu.cz/en/schedule/', 'scope': 'University-level exchange guidance'}; {'label': 'MENDELU exchange-student visa guidance', 'url': 'https://international.mendelu.cz/en/exchange-student/visa/', 'scope': 'University-level exchange guidance'}
+Challenges, warnings and missing information
+
+Preference fit is partial (40/100 documented assessment weighting).; Cannot verify attendance flexibility: course-specific attendance policy is not documented.; Cannot verify the workload preference: qualitative workload is not documented.; Home course does not document course-specific learning outcomes; that dimension will remain unavailable.; Candidate course does not document course-specific learning outcomes; that dimension will remain unavailable.; Mobility availability is not stated in the syllabus.; Missing course information: learning outcomes.; Course-specific attendance rules are not stated; the general MENDELU guideline needs confirmation with the lecturer.
+Source evidence
+
+Inspect extracted course information and sources
+
+Gemini request timing and size
+
+4. Artificial Intelligence · Academic evidence insufficient / Erasmus 41 · Low confidence
+Practical course profile
+
+Documented workload: 140 h · 28 h/ECTS (total student workload). Attendance details are incomplete; do not assume the course is flexible. Assessment uses a mix of formats. No weighting is stated.
+
+Academic compatibility
+
+Insufficient evidence
+
+Erasmus suitability
+
+41/100
+
+Workload
+
+140 h
+
+28 h/ECTS
+
+Attendance
+
+Unverified
+
+Assessment: Mixed · Inconsistent weighting total (80%)
+
+Advantages: Assessment format is documented as mixed.
+
+Important unknowns: course-specific attendance policy, mobility availability
+Academic compatibility
+
+Academic relevance: Insufficient evidence · assessment Insufficient evidence.
+
+Academic relationship cannot be established from the submitted evidence.
+
+The syllabus document provided for 'Artificial Intelligence' at MENDELU is empty of content description. Without knowing what the course actually teaches, I cannot assess overlap.
+
+Ects Content Overlap
+
+Not assessed
+
+No source-supported host-credit allocation, topic hours, or defensible topic-weight range was available.
+
+Content
+
+Not assessed
+
+At least one course lacks usable description or structured topic evidence.
+
+Topics
+
+Not assessed
+
+Structured topic detail is missing for at least one course.
+
+Outcomes
+
+Not assessed
+
+Explicit course-specific learning outcomes are missing from at least one course.
+
+Level
+
+Not assessed
+
+Explicit academic-level evidence is missing for at least one course.
+
+Ects Volume · 100% weight
+
+83/100
+
+ECTS content overlap: Cannot reliably estimate · Cannot reliably estimate.
+
+Home-course content covered: Not assessed · host-course content relevant: Not assessed.
+
+Overlap method: Cannot reliably estimate from the submitted syllabus detail.
+
+Components not assessed: ects_content_overlap, content, topics, outcomes, level
+
+Confidence limits: No defensible host-credit overlap estimate is available. One or both submitted syllabi lack structured topic detail. Course-specific learning outcomes are missing from at least one syllabus.
+
+Overlapping topics: No clear overlap established.
+
+Important topics not documented in candidate syllabus: No specific topic gaps identified from available evidence.
+
+Learning-outcome differences: No specific difference identified.
+Erasmus suitability
+
+Suitability 41/100. Utility is unavailable without an academic score.
+
+Preference criteria evaluated: 1 of 3 selected · Limited evidence.
+
+Cannot verify: attendance, workload
+
+Effective preference weights: assessment 100%
+
+Mobility status: Unknown.
+Difficulty and workload
+
+Difficulty: Unknown. No documented basis to estimate difficulty.
+
+Workload: Unknown. No documented basis to estimate workload.
+
+UdL: hours not documented (scope not specified).
+
+MENDELU: 140 h (total student workload; 5 ECTS · 28.0 h/ECTS).
+
+The documented hour totals cannot be directly compared because their scopes are missing or different.
+
+A per-ECTS intensity comparison is unavailable because hours or positive ECTS are missing.
+Assessment and attendance
+
+Assessment format: Mixed · Inconsistent weighting total (80%).
+
+Pass requirement — Assessment requirement: 60% minimum. Not a final-grade weighting.
+
+    Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · assessment requirements
+
+Active lecture/seminar/workshop/tutorial participation · participation · weight not displayed because the distribution is incomplete
+
+Source: Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Presentation or defence · presentation · weight not displayed because the distribution is incomplete
+
+Source: Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Mid-term test(s) · midterm_exam · weight not displayed because the distribution is incomplete
+
+Source: Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Final oral exam · final_exam · weight not displayed because the distribution is incomplete
+
+Source: Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment source: Course syllabus ENA-AI - Artificial Intelligence (FBE - WS 2026_2027).htm · Assessment criteria ratio
+
+Assessment weighting: Inconsistent weighting total (80%)
+
+Course-specific attendance requirements are not stated. MENDELU's general exchange-student guidance traditionally allows a maximum of two absences per course. Please confirm the exact policy with the lecturer.
+
+Examination requirements: ssessment methods: In order to obtain the credit, the following must be met: - prepare a semestral project according to the assignment and present this project (25 points, minimum 60%), of which defense of project assignment (reality) 5 points, continuous control of the project 10 points, defense of the project 10 points - Develop a data mining project (8 point
+
+Absence guidance: MENDELU's general Study and Examination Regulations require students to excuse illness or other obstacles and provide evidence within seven days. PEF faculty guidance says illness-related absences require a doctor's note and gives university representation as an example of another ground. Accepted grounds and procedures can vary by faculty and course. Informing a lecturer alone does not establish that an absence is formally excused; ask the lecturer how to compensate for a longer absence.
+
+Attendance source: {'label': 'MENDELU exchange-student academic schedule', 'url': 'https://international.mendelu.cz/en/schedule/', 'scope': 'University-level exchange guidance'}; {'label': 'MENDELU exchange-student visa guidance', 'url': 'https://international.mendelu.cz/en/exchange-student/visa/', 'scope': 'University-level exchange guidance'}
+Challenges, warnings and missing information
+
+Preference fit is partial (1/4 documented component count; weighting is not stated). Inconsistent weighting total (80%); the score uses unweighted component counts.; Cannot verify attendance flexibility: course-specific attendance policy is not documented.; Cannot verify the workload preference: qualitative workload is not documented.; Home course does not document course-specific learning outcomes; that dimension will remain unavailable.; Candidate course has little structured academic-content detail; the semantic comparison may be unavailable or provisional.; Mobility availability is not stated in the syllabus.; Missing course information: learning outcomes, course topics.; Course-specific attendance rules are not stated; the general MENDELU guideline needs confirmation with the lecturer.; Insufficient evidence to calculate a reliable academic compatibility score.
+Source evidence
+
+Inspect extracted course information and sources
+
+Gemini request timing and size
+
+UdL → MENDELU · Verify course details and recognition with your academic coordinators.
